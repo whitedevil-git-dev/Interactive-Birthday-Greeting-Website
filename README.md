@@ -29,3 +29,44 @@ An elegant, animated birthday greeting website built for a special friend. Open 
 ## 🚀 Live Demo
 
 Enable GitHub Pages and share the link with your friend:
+
+
+https://<your-username>.github.io/<repository-name>/
+
+
+---
+
+## 🛠️ Getting Started
+
+### Option A — Deploy with GitHub Pages (recommended)
+
+1. Create a new repository on GitHub.
+2. Upload `index.html` (or push it via Git).
+3. Go to **Settings → Pages**.
+4. Under **Source**, select **Deploy from a branch**, choose the `main` branch and the `/ (root)` folder.
+5. Click **Save**. Your site will be live within a minute at the Pages URL.
+
+### Option B — Run locally
+
+No build step is required. Simply open the file in a browser:
+
+```bash
+# Clone the repository
+git clone https://github.com/<your-username>/<repository-name>.git
+cd <repository-name>
+
+# Open directly, or serve it locally
+open index.html          # macOS
+start index.html         # Windows
+xdg-open index.html      # Linux
+
+
+💝 How to PersonalizeOn the page (easiest)Scroll to the "Make it yours" section, enter the friend's name, your signature, and your message, then click ✨ Save & update. The changes are stored in the browser and applied instantly.In the code (permanent defaults)Edit the DEFAULTS object inside the <script> section of index.html:
+
+
+const DEFAULTS = {
+  friend: 'Friend',
+  from: 'With all my love, your best friend 💖',
+  msg: "Your heartfelt message goes here…"
+};
+
